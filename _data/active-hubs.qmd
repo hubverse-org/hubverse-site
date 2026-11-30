@@ -105,7 +105,7 @@ hubs:
         repo: "reichlab/forecast-sandbox-2025-2026"
         forecasts: https://reichlab.io/forecast-sandbox-2025-2026-dashboard/forecast.html
         evals: https://reichlab.io/forecast-sandbox-2025-2026-dashboard/eval.html
-        count: 77
+        count: 88
       - name: "MetroCast Sandbox"
         description: "Hub serving as a sandbox/testbed for experimental Flu MetroCast forecasts before and during the 2025/2026 respiratory virus forecasting season."
         contact:
@@ -156,7 +156,7 @@ hubs:
         aws: reichlab-flu-metrocast-hub
         forecasts: https://reichlab.io/metrocast-dashboard/forecast.html
         evals: https://reichlab.io/metrocast-dashboard/eval.html
-        count: 24
+        count: 25
   ai4casting:
     logo: /includes/img/ai4casting.png
     name: "AI4Casting (U of Guelph)"
@@ -177,7 +177,7 @@ hubs:
         license: MIT License
         repo: ai4castinghub/hospitalization-forecast
         forecasts: https://4castinghub.uoguelph.ca/hospitalization/
-        count: 17
+        count: 18
         archived_dirs:
           - path: "auxiliary-data/target-data-archive/*"
             bucket: target-data
@@ -196,7 +196,7 @@ hubs:
         license: MIT License
         repo: ai4castinghub/rvdss-forecast
         forecasts: https://4castinghub.uoguelph.ca/respiratory-virus-detections/
-        count: 17
+        count: 18
         archived_dirs:
           - path: "auxiliary-data/target-data-archive/*"
             bucket: target-data
@@ -260,7 +260,7 @@ hubs:
         aws: cdcepi-flusight-forecast-hub
         forecasts: https://reichlab.io/flusight-dashboard/forecast.html
         evals: https://reichlab.io/flusight-dashboard/eval.html
-        count: 146
+        count: 154
       - name: "COVID-19 Forecast Hub"
         description: |
           A repository run by the US CDC to collect forecasts of weekly
@@ -310,7 +310,7 @@ hubs:
         repo: european-modelling-hubs/RespiCast-SyndromicIndicators
         forecasts: https://respicast.ecdc.europa.eu/forecasts/?disease=4&target=1
         evals: https://respicast.ecdc.europa.eu/evaluations/?disease=4&target=1
-        count: 39
+        count: 40
       - name: "European Covid-19 Forecasting Hub"
         description: |
           The European Covid-19 Forecasting Hub collates weekly
