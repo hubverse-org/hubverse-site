@@ -105,7 +105,7 @@ hubs:
         repo: "reichlab/forecast-sandbox-2025-2026"
         forecasts: https://reichlab.io/forecast-sandbox-2025-2026-dashboard/forecast.html
         evals: https://reichlab.io/forecast-sandbox-2025-2026-dashboard/eval.html
-        count: 88
+        count: 95
       - name: "MetroCast Sandbox"
         description: "Hub serving as a sandbox/testbed for experimental Flu MetroCast forecasts before and during the 2025/2026 respiratory virus forecasting season."
         contact:
@@ -177,7 +177,7 @@ hubs:
         license: MIT License
         repo: ai4castinghub/hospitalization-forecast
         forecasts: https://4castinghub.uoguelph.ca/hospitalization/
-        count: 18
+        count: 19
         archived_dirs:
           - path: "auxiliary-data/target-data-archive/*"
             bucket: target-data
@@ -196,7 +196,7 @@ hubs:
         license: MIT License
         repo: ai4castinghub/rvdss-forecast
         forecasts: https://4castinghub.uoguelph.ca/respiratory-virus-detections/
-        count: 18
+        count: 19
         archived_dirs:
           - path: "auxiliary-data/target-data-archive/*"
             bucket: target-data
@@ -260,7 +260,7 @@ hubs:
         aws: cdcepi-flusight-forecast-hub
         forecasts: https://reichlab.io/flusight-dashboard/forecast.html
         evals: https://reichlab.io/flusight-dashboard/eval.html
-        count: 154
+        count: 157
       - name: "COVID-19 Forecast Hub"
         description: |
           A repository run by the US CDC to collect forecasts of weekly
@@ -310,7 +310,7 @@ hubs:
         repo: european-modelling-hubs/RespiCast-SyndromicIndicators
         forecasts: https://respicast.ecdc.europa.eu/forecasts/?disease=4&target=1
         evals: https://respicast.ecdc.europa.eu/evaluations/?disease=4&target=1
-        count: 40
+        count: 41
       - name: "European Covid-19 Forecasting Hub"
         description: |
           The European Covid-19 Forecasting Hub collates weekly
@@ -322,7 +322,7 @@ hubs:
         repo: european-modelling-hubs/RespiCast-Covid19
         forecasts: https://respicast.ecdc.europa.eu/forecasts/?disease=5
         evals: https://respicast.ecdc.europa.eu/evaluations/?disease=5
-        count: 19
+        count: 26
       - name: "RespiCompass - ECDC's Respiratory Diseases Scenario Hub"
         description: |
           RespiCompass is a platform dedicated to hosting and sharing
@@ -477,7 +477,7 @@ hubs:
         license: MIT License
         repo: "InsightNet-US/BDBV-Modeling-Hub"
         aws: bdbv-modeling-hub
-        count: 17
+        count: 18
   bleicham:
     logo: /includes/img/DMA-PRIME-Logo.png
     name: "DMA-PRIME"
