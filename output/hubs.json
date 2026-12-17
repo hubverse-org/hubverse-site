@@ -15,6 +15,7 @@
     {"org": "european-modelling-hubs", "repo": "RespiCompass", "archived_dirs": ["Previous_Rounds/*/model-output", "Previous_Rounds/*/target-data"]},
     {"org": "HopkinsIDD", "repo": "rsv-forecast-hub"},
     {"org": "hubverse-org", "repo": "covid19-forecast-hub-archive"},
+    {"org": "hubverse-org", "repo": "election-forecasts-2020-archive"},
     {"org": "hubverse-org", "repo": "flusight_hub_archive"},
     {"org": "InsightNet-US", "repo": "BDBV-Modeling-Hub"},
     {"org": "midas-network", "repo": "covid19-scenario-modeling-hub"},

@@ -66,6 +66,15 @@ hubs:
         repo: "hubverse-org/flusight_hub_archive"
         aws: "uscdc-flusight-hub-v1"
         count: 99
+      - name: "Archival US Election Forecasts (2020)"
+        description: "Forecasts of the 2020 US presidential and Senate elections from FiveThirtyEight, The Economist, JHK Forecasts, and The Progress Campaign, originally collected in Zoltar and reformatted to align with the hubverse format."
+        contact:
+          - name: "Nick Reich"
+            email: "nick@umass.edu"
+        license: "CC-BY 4.0 license"
+        repo: "hubverse-org/election-forecasts-2020-archive"
+        aws: "election-forecasts-2020-archive"
+        count: 7
   reichlab-modeldev:
     logo: /includes/img/reichlab.png
     name: "Reich Lab"
