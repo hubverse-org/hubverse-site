@@ -165,7 +165,7 @@ hubs:
         aws: reichlab-flu-metrocast-hub
         forecasts: https://reichlab.io/metrocast-dashboard/forecast.html
         evals: https://reichlab.io/metrocast-dashboard/eval.html
-        count: 25
+        count: 27
   ai4casting:
     logo: /includes/img/ai4casting.png
     name: "AI4Casting (U of Guelph)"
@@ -269,7 +269,7 @@ hubs:
         aws: cdcepi-flusight-forecast-hub
         forecasts: https://reichlab.io/flusight-dashboard/forecast.html
         evals: https://reichlab.io/flusight-dashboard/eval.html
-        count: 160
+        count: 166
       - name: "COVID-19 Forecast Hub"
         description: |
           A repository run by the US CDC to collect forecasts of weekly
@@ -282,7 +282,7 @@ hubs:
         aws: covid19-forecast-hub
         forecasts: https://reichlab.io/covidhub-dashboard/forecast.html
         evals: https://reichlab.io/covidhub-dashboard/eval.html
-        count: 34
+        count: 35
       - name: "RSV Forecast Hub"
         description: "A repository run by the US CDC to collect forecasts of weekly new hospitalizations and the percentage of emergency department visits due to RSV. \n"
         contact:
@@ -290,7 +290,7 @@ hubs:
             email: rsvhub@cdc.gov
         license: Apache License 2.0
         repo: CDCgov/rsv-forecast-hub
-        count: 25
+        count: 26
       - name: "Paraguay Forecast Hub"
         description: "The Paraguay Forecast Hub is designed to collect forecast data for weekly \nnew severe acute respiratory infection (SARI) hospitalizations during 2024 \ninfluenza season in Paraguay.\n"
         contact:
@@ -456,7 +456,7 @@ hubs:
         repo: dailypartita/China-Infectious-Disease-Forecast-Hub
         forecasts: https://dailypartita.github.io/China-Infectious-Disease-Forecast-Dashboard/forecast.html
         evals: https://dailypartita.github.io/China-Infectious-Disease-Forecast-Dashboard/eval.html
-        count: 22
+        count: 13
   sjfox:
     logo: /includes/img/Northern_Arizona_U_logo.png
     name: "Northern Arizona University"
